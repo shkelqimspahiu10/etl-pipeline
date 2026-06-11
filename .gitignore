@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+pipeline.db
+pipeline_log.csv
